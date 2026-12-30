@@ -1,0 +1,10 @@
+
+[CONTENT]
+{
+    "Project name": "project_name"
+    "Idea name": "idea name"
+    "Idea description": "idea description"
+    "Idea justification": "idea justification"
+}
+[/CONTENT]
+

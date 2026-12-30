@@ -1,0 +1,9 @@
+
+[CONTENT]
+{
+    "Project name": "",
+    "Personas": [{"Name":"Persona1 name", "Age:Persona1 age","Demographic":"Persona1 Demographic", "Biography":"Persona1 biography","Goals":"Persona1 goals","Fustrations","Persona1 fustrations"},
+                {"Name":"Persona2 name", "Age:Persona2 age","Demographic":"Persona2 Demographic", "Biography":"Persona2 biography","Goals":"Persona2 goals","Fustrations","Persona2 fustrations"}],
+}
+[/CONTENT]
+

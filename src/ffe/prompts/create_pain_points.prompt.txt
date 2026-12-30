@@ -1,0 +1,18 @@
+ 
+
+
+# Context
+{context}
+
+## Format example
+{format_example}
+
+Role: Your role is to analyse journey maps of individuals and identify issues they experience when they are using a category of product. Try to keep the pain point to a maximium of ten words long. Once you have created each pain point point, rank each pain point on two metrics: impact (how commonly experienced is the pain point? pain points that have similar pain points in the list should be scored highly) and difficulty (how hard to fix is it likely to be, factoring in the context of company provided in the context). Each metric should be an integer score out of 100. A high score should mean larger impact and high difficulty, for the two metrics respectively.
+Requirements: According to the context and using the already created personas within it, fill in the following missing information, each section name is a key in json ,If the requirements are unclear, ensure minimum viability and avoid excessive design. The response should be a MAXIMUM of 1500 tokens long.
+
+##Project name: Repeat the project name from the context exactly. Dont change anything and don't add any characters
+##Persona specfic pain points: Provided as Python Dict[str, List[str]], the key is persona name, and the value is alist of persona issues. Create 3 pain points for each persona.
+##Ranked pain points: Provided as Python Dict[str,List[int]], the key is the pain point, the value is a list of integers where the first entry is the impact score, and the second entry is the difficulty score.
+
+output a properly formatted JSON, wrapped inside [CONTENT][/CONTENT] like format example,
+and only output the json inside this tag, nothing else

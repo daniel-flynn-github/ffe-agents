@@ -1,0 +1,6 @@
+# Default settings. Put your key in the OPENAI_API_KEY environment variable,
+# or in config/key.yaml, which is ignored by git and overrides this file.
+OPENAI_API_BASE: "https://api.openai.com/v1"
+OPENAI_API_MODEL: "gpt-4"
+MAX_TOKENS: 2500
+RPM: 10

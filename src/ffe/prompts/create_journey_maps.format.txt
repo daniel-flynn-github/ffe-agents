@@ -1,0 +1,8 @@
+
+[CONTENT]
+{
+    "Project name": "project_name"
+    "Journey Maps": {"persona 1":"","persona 2":""}
+}
+[/CONTENT]
+

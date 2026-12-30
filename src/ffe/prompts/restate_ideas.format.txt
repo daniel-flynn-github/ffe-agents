@@ -1,0 +1,10 @@
+
+        [CONTENT]
+        {
+            "Project name": "project_name"
+            "Ideas": [{"Idea name":"", "Description":""},
+                    {"Idea name":"", "Description":""}]
+        }
+        [/CONTENT]
+
+        

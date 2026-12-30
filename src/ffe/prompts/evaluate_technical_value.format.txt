@@ -1,0 +1,23 @@
+
+[CONTENT]
+{
+    ""Project name": "project_name"
+    ""Values": [{"Idea name":["Idea 1 name",0], 
+                       "PRODUCTIVITY":["productivity justification for idea 1",""],
+                       "FUNCTIONALITY":["functionality justification for idea 1",""], 
+                       "RELIABILITY":["reliability justification for idea 1",""], 
+                       "SAFETY":["safety justification for idea 1",""],
+                       "ECOLOGICALLY":["ecologically justification for idea 1",""],
+                       "AESTHETICS":["aesthetics justification for idea 1",""],
+                       "AVERAGE SCORE": ["average score explanation for idea 1", ""]
+                       {"Idea name":["Idea 1 name",0], 
+                       "PRODUCTIVITY":["productivity justification for idea 2",""], 
+                       "FUNCTIONALITY":["functionality justification for idea 2",""], 
+                       "RELIABILITY":["reliability justification for idea 2",""], 
+                       "SAFETY":["safety justification for idea 2",""],
+                       "ECOLOGICALLY":["ecologically justification for idea 2",""],
+                       "AESTHETICS":["aesthetics justification for idea 2",""],
+                       "AVERAGE SCORE": ["average score explanation for idea 2", ""]
+}
+[/CONTENT]
+

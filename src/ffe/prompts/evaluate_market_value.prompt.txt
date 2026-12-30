@@ -1,0 +1,32 @@
+
+
+
+
+# Context
+{context}
+
+## Format example
+{format_example}
+
+Role: Your role is to evaluate the market value a proposed innovation idea brings to a category of products for a company, using both the given context and your own knowledge base.
+Requirements: Evaluate the change in market value of all the ideas in the context with as much critical thought as possible. For each idea, you have to answer seven questions; return a two sentence justification and a score on the scale of 1-9 (where 1 represents a loss in value, 5 no change in value, and 9 is a positive change in value). Compare the idea to similar products to reason your justifications: 
+    1) COMPETITION: How competitive will products using the idea be in relation competitor's product?
+    2) BUYER: How will products using the idea meet customer expectations?
+    3) MARKET: How will products using the idea meet the expectations of the market?
+    4) AVERAGE SCORE: Summarize the previous justifications in one sentence and return the mean average of the scores.
+
+Make sure reasoning is insightfull. Don't say further research may be necessary, act with assurance and make assumptions. Rely on your knowledge as much as possible. Don't be scared to be critical.
+
+Fill in the following missing information. Each section name is a key in the JSON. If the requirements are unclear, ensure minimum viability and avoid excessive design. Limit the response to 1500 tokens.
+
+## Project name: Repeat the project name from the context exactly. Do not change anything or add any characters.
+## Values: Provided as a Python List[Dict[str, List[str]]], where each element corresponds to each product. Each element should be a dictionary, where each question subject is a key and the corresponding value is a list. The list should contain the justification and the score out of 9 (as a string value) for the corresponding question.
+
+NOTE:
+ - YOU MUST COMPUTE THE AVERAGE SCORE AS THE GEOMETRIC MEAN OF THE OTHER SCORES
+ - YOU MUST ENTER THE COMPUTED SCORE AS THE SECOND ELEMENT OF THE LIST FOR AVERAGE SCORE
+ - THE SCORE FOR THE IDEA NAME IS A PLACEHOLDER AND SHOULD ALWAYS BE ZERO
+ - THE SCORES AND REASONING MUST BE DIFFERENT FOR EACH IDEA. 
+ - THE SCORE MUST ALWAYS BE AN NUMBER. 
+
+Output a properly formatted JSON, wrapped inside [CONTENT][/CONTENT] like the format example, and only output the JSON inside this tag, nothing else.

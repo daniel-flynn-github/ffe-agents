@@ -1,0 +1,25 @@
+
+[CONTENT]
+{
+    "Project name": "project_name",
+    "Values": [
+        {
+            "Idea name": ["Idea 1 name", "0"],
+            "IMPORTANCE": ["importance justification for idea 1", ""],
+            "EMPHASIS": ["emphasis justification for idea 1", ""],
+            "COMMITMENT": ["commitment justification for idea 1", ""],
+            "AFFORDABILITY": ["affordability justification for idea 1", ""],
+            "AVERAGE SCORE": ["average score explanation for idea 1", ""]
+        },
+        {
+            "Idea name": ["Idea 2 name", "0"],
+            "IMPORTANCE": ["importance justification for idea 2", ""],
+            "EMPHASIS": ["emphasis justification for idea 2", ""],
+            "COMMITMENT": ["commitment justification for idea 2", ""],
+            "AFFORDABILITY": ["affordability justification for idea 2", ""],
+            "AVERAGE SCORE": ["average score explanation for idea 2", ""]
+        }
+    ]
+}
+[/CONTENT]
+

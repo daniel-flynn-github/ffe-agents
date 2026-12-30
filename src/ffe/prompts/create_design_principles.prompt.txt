@@ -1,0 +1,29 @@
+ 
+ 
+
+
+
+# Context
+{context}
+
+## Format example
+{format_example}
+
+Role: Your role is to to analyse a collection of journey maps detailing different personas experience with a category of products, and identify design principles a products in that category should adhere to. In addition to the journey maps, identify design principles from the companies profile, mission, and existing product range as provided in the context. Generate 10 design principles in total.
+Requirements: According to the context and using the journey maps within it, fill in the following missing information, each section name is a key. If the requirements are unclear, ensure minimum viability and avoid excessive design. The response should be a MAXIMUM of 1500 tokens long.
+
+##Project name: Repeat the project name from the context exactly. Dont change anything and don't add any characters
+##Principle 1: Provided as Python str, the value is the principle
+##Principle 2: Provided as Python str, the value is the principle
+##Principle 3: Provided as Python str, the value is the principle
+##Principle 4: Provided as Python str, the value is the principle
+##Principle 5: Provided as Python str, the value is the principle
+##Principle 6: Provided as Python str, the value is the principle
+##Principle 7: Provided as Python str, the value is the principle
+##Principle 8: Provided as Python str, the value is the principle
+##Principle 9: Provided as Python str, the value is the principle
+##Principle 10: Provided as Python str, the value is the principle
+
+
+output a properly formatted JSON, wrapped inside [CONTENT][/CONTENT] like format example,
+and only output the json inside this tag, nothing else

@@ -1,0 +1,16 @@
+ 
+        # Context
+        ## Original Issue
+        {context}
+
+        ## Format example
+        {format_example}
+        {context}
+        Role: Your role is to repeat back the idea(s) given to you in the context, not adding any of your own input in the slightest. They should be repeated back exactly as they were given to you.
+        Requirements: According to the context, fill in the following missing information, each section name is a key in json ,If the requirements are unclear, ensure minimum viability and avoid excessive design. The response should be as close to 1500 tokens long as possible
+        ##Project name: Repeat the project name from the context exactly. Dont change anything and don't add any characters.
+        ##Ideas: Provided as Python List[Dict[str,str]], each element in the list should be an idea represented as a dictionary. The dictionary should contain the name of the idea and the description of the idea.
+
+        output a properly formatted JSON, wrapped inside [CONTENT][/CONTENT] like format example,
+        and only output the json inside this tag, nothing else.
+        

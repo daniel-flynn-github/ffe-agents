@@ -1,0 +1,25 @@
+
+[CONTENT]
+{
+    "Project name": "project_name",
+    "Values": [
+        {
+            "Idea name": ["Idea 1 name", "0"],
+            "NECESSITY": ["necessity justification for idea 1", ""],
+            "NOVELTY": ["novelty justification for idea 1", ""],
+            "USEFULNESS": ["usefulness justification for idea 1", ""],
+            "USABILITY": ["usability justification for idea 1", ""],
+            "AVERAGE SCORE": ["average score explanation for idea 1", ""]
+        },
+        {
+            "Idea name": ["Idea 2 name", "0"],
+            "NECESSITY": ["necessity justification for idea 2", ""],
+            "NOVELTY": ["novelty justification for idea 2", ""],
+            "USEFULNESS": ["usefulness justification for idea 2", ""],
+            "USABILITY": ["usability justification for idea 2", ""],
+            "AVERAGE SCORE": ["average score explanation for idea 2", ""]
+        }
+    ]
+}
+[/CONTENT]
+

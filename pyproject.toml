@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffe-agents"
+version = "1.0.0"
+description = "Multi-agent automation of the Fuzzy Front End of product innovation, built on MetaGPT"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+dependencies = [
+    "loguru>=0.6",
+    "openai>=0.28,<1",
+    "pydantic>=1.10,<2",
+    "PyYAML>=6",
+    "tenacity>=8.2",
+    "tiktoken>=0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+ffe = "ffe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ffe = ["prompts/*.txt"]
+metagpt = ["LICENSE", "NOTICE.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["src/metagpt"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

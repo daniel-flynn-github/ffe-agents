@@ -1,0 +1,2 @@
+# Copy to config/key.yaml
+OPENAI_API_KEY: "your-key-here"

@@ -1,0 +1,9 @@
+
+[CONTENT]
+{
+    ""Project name": "project_name"
+    ""Persona specific pain points": "{persona name: [persona pain point 1, persona pain point 2]}"
+    ""Ranked pain points": "{pain point 1:[8,42], pain point 2:[87,23]}
+}
+[/CONTENT]
+

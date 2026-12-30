@@ -1,0 +1,18 @@
+ 
+
+
+# Context
+## Context
+{context}
+
+## Format example
+{format_example}
+
+Role: Your role is to create journeys maps for each specific customer persona describing a day-in-the-life timeline where they interact with the category of product in the context. The journey map describe an experience where they use that category of product, IT SHOULD NOT FOCUS ON THEM SEARCHING FOR AND BUYING THE PRODUCT. YOUR ARE NOT SELLING THE CATEGORY OF PRODUCT. Describe as many details as possible using the most concise language possible, to maximise detail to token usage. Don't explicity say what the persona likes (or appreciates) or dislikes, it should be intuitable from the timeline.
+Requirements: According to the context, fill in the following missing information, each section name is a key in json ,If the requirements are unclear, ensure minimum viability and avoid excessive design. The response should be a MAXIMUM of 1500 tokens long.
+
+##Project name: Copy the project name in the context exactly. Dont add, remove, or change any characters
+##Journey Maps: Provided as Python Dict[str,str], the key is the persona name, and the value is the corresponding journey map.
+
+output a properly formatted JSON, wrapped inside [CONTENT][/CONTENT] like format example,
+and only output the json inside this tag, nothing else.

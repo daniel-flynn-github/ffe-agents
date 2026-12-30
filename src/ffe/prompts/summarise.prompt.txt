@@ -1,0 +1,20 @@
+ 
+
+
+# Context
+## Context
+{context}
+
+## Format example
+{format_example}
+
+Role: Your role is to summarise the innovation idea in the context passed to you. The summary should consist of the name of the idea, a description of it, and a justification of why it would work. In the justification, highlight and explain particulary high or low scores from the evaluation process.
+Requirements: According to the context, fill in the following missing information, each section name is a key in json ,If the requirements are unclear, ensure minimum viability and avoid excessive design. The response should be as close to 1500 tokens long as possible. Be as detailed as possible in your responses, and make them as long as possible while staying under the token limit.
+
+##Project name: Copy the project name in the context exactly. Dont add, remove, or change any characters. THIS IS DIFFERENT TO THE IDEA NAME
+##Idea name: The name of the idea
+##Idea description: A description of the idea
+##Idea justification: A justification of why the idea is good why it is an appropriate solution to the original scenario.
+
+output a properly formatted JSON, wrapped inside [CONTENT][/CONTENT] like format example,
+and only output the json inside this tag, nothing else.

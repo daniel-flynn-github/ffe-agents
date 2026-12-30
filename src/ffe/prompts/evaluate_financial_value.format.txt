@@ -1,0 +1,23 @@
+
+[CONTENT]
+{
+    "Project name": "project_name",
+    "Values": [
+        {
+            "Idea name": ["Idea 1 name", "0"],
+            "SALES VOLUME": ["sales volume justification for idea 1", ""],
+            "RATE OF RETURN": ["rate of return justification for idea 1", ""],
+            "PAYBACK TIME": ["payback time justification for idea 1", ""],
+            "AVERAGE SCORE": ["average score explanation for idea 1", ""]
+        },
+        {
+            "Idea name": ["Idea 2 name", "0"],
+            "SALES VOLUME": ["sales volume justification for idea 2", ""],
+            "RATE OF RETURN": ["rate of return justification for idea 2", ""],
+            "PAYBACK TIME": ["payback time justification for idea 2", ""],
+            "AVERAGE SCORE": ["average score explanation for idea 2", ""]
+        }
+    ]
+}
+[/CONTENT]
+
