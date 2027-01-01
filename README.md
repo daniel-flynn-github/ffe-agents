@@ -4,7 +4,7 @@ A team of LLM agents that takes a design brief and carries out the *Fuzzy Front 
 
 This was my undergraduate dissertation project at the University of Glasgow (2024). The full write-up is in [report.pdf](report.pdf), and there is a shorter [presentation](docs/presentation.pdf).
 
-> **Note:** This repository has been reformatted since the dissertation was submitted. The code has been restructured, some bugs have been fixed, and raw study data has been removed, so it does not exactly match the version described in the report. The report itself is unchanged.
+> **Note:** This repository has been reformatted since the dissertation was submitted. The code has been restructured, some bugs have been fixed, and raw study data has been removed, so it does not exactly match the version described in the report. The report itself is unchanged. Claude, Anthropic's AI assistant, was used for this reworking of the repository, not for the content of the project itself: the original system, study and report.
 
 ## How it works
 
